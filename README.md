@@ -1,4 +1,4 @@
-# Hi, I'm Lloyd 👋
+# Hi, I'm Lloyd
 
 Aspiring Data Analyst with experience in SQL, Excel, Power BI, and Python. I enjoy transforming raw data into meaningful insights and interactive dashboards.
 
@@ -9,15 +9,15 @@ Aspiring Data Analyst with experience in SQL, Excel, Power BI, and Python. I enj
 - Data Cleaning
 - Data Visualization
 
- 📂 Featured Projects
+ Featured Projects
 
- 📊 Healthcare Dashboard (Power BI)
+ Healthcare Dashboard (Power BI)
 - Built an interactive Healthcare dashboard.
 - Analyzed Healthcare trends and KPIs.
 - Tools: Power BI, Excel
 
- 📈 Excel
+ Excel
 - Data cleaning, organizing, validation.
 
-## 📫 Contact
+Contact
 - Email: johnlloydcpostre@gmail.com
